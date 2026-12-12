@@ -30,8 +30,8 @@ $Group "game"
 
 $Group "shaders"
 {
-	//"game_shader_generic_example"
-	"game_shader_generic_std"
+	"game_shader_generic_example"
+	//"game_shader_generic_std"
 
 	"mathlib"
 	"tier1"
@@ -67,10 +67,10 @@ $Group "everything"
 	"vvis_dll"
 	"vvis_launcher"
 
-	//"game_shader_generic_example"
+	"game_shader_generic_example"
 
 	// For Mapbase, we want to override all shaders
-	"game_shader_generic_std"
+	//"game_shader_generic_std"
 }
 
 $Group "dedicated"
