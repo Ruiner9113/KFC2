@@ -14,9 +14,6 @@
 #pragma once
 #endif
 
-#if !defined( SOURCE_SDK )
-#include "imaterialsysteminternal.h"
-#endif
 
 #include "tier0/dbg.h"
 #include "tier2/tier2.h"
@@ -82,16 +79,6 @@ inline IHardwareConfigInternal *HardwareConfig()
 	return g_pHWConfig;
 }
 
-#if !defined( SOURCE_SDK )
-//-----------------------------------------------------------------------------
-// Accessor to get at the material system
-//-----------------------------------------------------------------------------
-inline IMaterialSystemInternal* MaterialSystem()
-{
-	extern IMaterialSystemInternal *g_pInternalMaterialSystem;
-	return g_pInternalMaterialSystem;
-}
-#endif
 
 inline IShaderUtil* ShaderUtil()
 {
